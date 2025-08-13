@@ -1,0 +1,19 @@
+HVAC Maintenance Manual - Chiller Model CX-400
+----------------------------------------------
+1. Weekly Tasks:
+   - Inspect condenser coils; clean if delta-T > 12°C.
+   - Check vibration levels: alert if RMS > 5.0 mm/s.
+   - Verify refrigerant pressure is within 0.9–1.1x nominal.
+
+2. Monthly Tasks:
+   - Replace air filters if pressure drop > 150 Pa.
+   - Lubricate compressor bearings.
+   - Calibrate temperature sensors.
+
+3. Fault Codes:
+   - E21: High discharge temperature – reduce load and inspect condenser fan.
+   - E32: Low suction pressure – check for leaks and recharge refrigerant.
+
+Energy Optimization Tips:
+- Implement night setback to 25°C in unoccupied zones.
+- Pre-cool from 7:30–8:00 to flatten peak demand.

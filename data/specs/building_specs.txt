@@ -1,0 +1,11 @@
+Building Specifications - Tower A
+---------------------------------
+- Floors: 12, total area 25,000 m²
+- HVAC Zoning: East, West, Core
+- Sensors:
+  * Temperature (°C) in each zone, 1 Hz
+  * Vibration (mm/s) on compressor shafts, 10 Hz
+  * Humidity (%RH), 0.2 Hz
+  * Power (kW) at main chiller, 1/60 Hz
+- Comfort Target: 23–25°C, 40–60% RH
+- Energy Contract: Peak tariff 11:00–17:00 IST

@@ -1,0 +1,6 @@
+RandomForest Predictive Maintenance Model
+========================================
+Precision (class 1): 0.000
+Recall    (class 1): 0.000
+F1        (class 1): 0.000
+Accuracy           : 1.000
